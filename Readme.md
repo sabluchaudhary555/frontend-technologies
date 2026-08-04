@@ -76,4 +76,4 @@
 - Code organization
 - Naming conventions
 - Performance optimization
-- SEO basics
+- SEO basics to advance
